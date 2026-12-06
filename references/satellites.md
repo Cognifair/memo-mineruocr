@@ -86,6 +86,16 @@
       "marketplace_listing": null,
       "version_url": "https://raw.githubusercontent.com/Cognifair/memo-cardlink/main/version.json"
     }
-  ]
+  ],
+  "series_self": {
+    "id": "memo-mineruocr",
+    "name": "Memo-MinerUOCR",
+    "capability": "扫描件与大 PDF 识别、拆分并合并 Markdown",
+    "install_source": "github_public_repository",
+    "repository_url": "https://github.com/Cognifair/memo-mineruocr",
+    "repository_branch": "main",
+    "marketplace_listing": null,
+    "version_url": "https://raw.githubusercontent.com/Cognifair/memo-mineruocr/main/version.json"
+  }
 }
 ```

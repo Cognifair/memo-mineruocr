@@ -2,10 +2,12 @@
 name: memo-mineruocr
 description: Memo-MinerUOCR，识别 PDF、扫描件和文档图片并交付 Markdown，支持大 PDF 按页数和大小拆分、MinerU 云端任务续跑、图片引用整理与有序合并。首次使用先询问本地 MinerU OCR 引擎或 MinerUOCR 云端精准解析；云端引导安全配置 Token，不使用 Agent 轻量解析。不负责知识拆解、制卡或 Markji 写入。
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
-# Memo-MinerUOCR v2.0.0
+# Memo-MinerUOCR v2.0.1
+
+**系列同步（S0）**：正式业务开场按 [系列同步](references/series-sync.md)；纯本地备料、校验、离线测试及已完成 S0 的同一任务不触发。
 
 调用名 `$memo-mineruocr`；展示名「Memo-MinerUOCR」。它是 `memo-cardest` 的可选材料识别支链，也可独立把大文档转为 Markdown。OCR 结果不是已制成的卡片；不要自动总结、删减原文或调用 Markji。
 
