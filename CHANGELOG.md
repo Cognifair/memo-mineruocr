@@ -2,6 +2,15 @@
 
 遵循语义化版本：修 bug → patch，新增能力 → minor，改变契约 → major。
 
+## v2.0.2 — 2026-12-09
+
+影响面：memo-mineruocr(SKILL.md, README.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
+
+### 变更
+
+- 对齐系列同步框架：统一 S0 入口、更新检查与维护收尾路由。
+- 不改变 OCR/文档转换业务契约。
+
 ## v2.0.1 — 2026-12-06
 
 影响面：memo-mineruocr(SKILL.md, agents/openai.yaml, references/series-sync.md, references/satellites.md, scripts/check_updates.py, scripts/test_check_updates.py, version.json)
